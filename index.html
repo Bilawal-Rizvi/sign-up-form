@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Form validation in js</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<div class="container">
+    <div class="box">
+        <header class="sign-up">
+            <h1>Sign up</h1>
+        </header>
+        <main class="signup-body">
+            <form>
+                <div>
+                <label for="name">Full Name</label>
+                <input type="text" placeholder="Type Name Here" id="name" required>
+                <i class="fa-solid  cross"></i>
+                <span id="NameError">Name is required</span>
+           </div>
+            <div>
+                <label for="email">Email-id</label>
+                <input type="email " placeholder="Type Email Here" id="email" required>
+                
+                <i class="fa-solid  cross"></i>
+                <span id="EmailError">Email is required</span>
+           </div>
+            <div>
+                <label for="password">Full Name</label>
+                <input type="password" placeholder="Type password here" id="password" required min="8"
+                max="30">
+         
+                <i class="fa-solid  cross"></i>
+                <span id="passError">Password is required</span>
+
+           </div>
+           <div>
+            <input type="submit" value="Create Account" id="submitBtn">
+           </div>
+         </form>
+        </main>
+        <footer>
+            <p>Already have an account? <a href="#">login</a></p>
+        </footer>
+    </div>
+</div>
+    <script src='main.js'></script>
+
+</body>
+</html>
